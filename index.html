@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>车辆首页 - tc-car</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 手机状态栏 -->
+    <div class="status-bar">
+        <span class="time">09:00</span>
+        <div class="status-icons">
+            <i class="fas fa-signal"></i>
+            <i class="fas fa-wifi"></i>
+            <i class="fas fa-battery-full"></i>
+        </div>
+    </div>
+
+    <!-- 页面标题 -->
+    <div class="page-header">
+        <h1>车辆首页</h1>
+    </div>
+
+    <!-- Tab 切换 -->
+    <div class="tab-bar">
+        <div class="tab-item active">今日报备车辆</div>
+        <div class="tab-item">明日报备车辆</div>
+    </div>
+
+    <!-- 日期和统计信息 -->
+    <div class="date-section">
+        <div class="date-main">
+            <span class="date">2026年3月1日</span>
+            <span class="weekday">星期五</span>
+        </div>
+        <div class="stats">
+            <span>本日团队总计 <strong>88</strong> 个</span>
+            <span class="divider">|</span>
+            <span>本日车辆总计 <strong>88</strong> 辆</span>
+        </div>
+    </div>
+
+    <!-- 搜索和操作栏 -->
+    <div class="action-bar">
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" placeholder="搜索车牌号">
+        </div>
+        <button class="btn-phone">
+            <i class="fas fa-phone"></i>
+            值班电话
+        </button>
+    </div>
+
+    <!-- 车辆卡片列表 -->
+    <div class="card-list">
+        <!-- 卡片1 -->
+        <div class="vehicle-card">
+            <div class="card-header">
+                <span class="tag">院内</span>
+                <span class="school-name">北京市丰台区第八中学</span>
+            </div>
+            <div class="card-info">
+                <div class="info-row">
+                    <span class="label"><i class="fas fa-user-friends"></i> 团队人数</span>
+                    <span class="value">88 人</span>
+                </div>
+                <div class="info-row">
+                    <span class="label"><i class="fas fa-clock"></i> 来访场次</span>
+                    <span class="value time-range">09:00 - 10:30</span>
+                </div>
+            </div>
+            <div class="plate-list">
+                <div class="plate-item green">
+                    <span class="plate-number">京A·BZ1093</span>
+                    <span class="plate-type">轿车</span>
+                </div>
+                <div class="plate-item orange">
+                    <span class="plate-number">京A·88888</span>
+                    <span class="plate-type">大型巴士</span>
+                </div>
+                <div class="plate-item blue">
+                    <span class="plate-number">京A·88888</span>
+                    <span class="plate-type">商务车</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 卡片2 -->
+        <div class="vehicle-card">
+            <div class="card-header">
+                <span class="tag">院内</span>
+                <span class="school-name">北京市丰台区第八中学</span>
+            </div>
+            <div class="card-info">
+                <div class="info-row">
+                    <span class="label"><i class="fas fa-user-friends"></i> 团队人数</span>
+                    <span class="value">88 人</span>
+                </div>
+                <div class="info-row">
+                    <span class="label"><i class="fas fa-clock"></i> 来访场次</span>
+                    <span class="value time-range">09:00 - 10:30</span>
+                </div>
+            </div>
+            <div class="plate-list">
+                <div class="plate-item green">
+                    <span class="plate-number">京A·BZ1093</span>
+                    <span class="plate-type">轿车</span>
+                </div>
+                <div class="plate-item blue">
+                    <span class="plate-number">京A·88888</span>
+                    <span class="plate-type">商务车</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 卡片3 -->
+        <div class="vehicle-card">
+            <div class="card-header">
+                <span class="tag">院内</span>
+                <span class="school-name">北京市丰台区第八中学</span>
+            </div>
+            <div class="card-info">
+                <div class="info-row">
+                    <span class="label"><i class="fas fa-user-friends"></i> 团队人数</span>
+                    <span class="value">88 人</span>
+                </div>
+                <div class="info-row">
+                    <span class="label"><i class="fas fa-clock"></i> 来访场次</span>
+                    <span class="value time-range">09:00 - 10:30</span>
+                </div>
+            </div>
+            <div class="plate-list">
+                <div class="plate-item orange">
+                    <span class="plate-number">京A·88888</span>
+                    <span class="plate-type">大型巴士</span>
+                </div>
+                <div class="plate-item blue">
+                    <span class="plate-number">京A·88888</span>
+                    <span class="plate-type">商务车</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
